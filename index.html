@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ReboqueMaster | Carretinhas e Reboques Homologados</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-slate-50 text-slate-900">
+
+    <nav class="fixed w-full z-50 bg-white/80 backdrop-blur-md border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="flex items-center gap-2">
+                    <i class="fas fa-truck-pickup text-blue-600 text-2xl"></i>
+                    <span class="text-xl font-bold tracking-tight text-slate-800 uppercase">Reboque<span class="text-blue-600">Master</span></span>
+                </div>
+                <div class="hidden md:flex space-x-8 text-sm font-medium">
+                    <a href="#home" class="hover:text-blue-600 transition">Início</a>
+                    <a href="#estoque" class="hover:text-blue-600 transition">Modelos</a>
+                    <a href="#contato" class="hover:text-blue-600 transition">Contato</a>
+                </div>
+                <a href="https://wa.me/5511999999999" target="_blank" class="bg-blue-600 text-white px-5 py-2 rounded-full font-semibold hover:bg-blue-700 transition flex items-center gap-2 text-sm">
+                    <i class="fab fa-whatsapp"></i> Orçamento
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="relative pt-32 pb-16 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 text-center relative z-10">
+            <h1 class="text-4xl md:text-6xl font-extrabold mb-6 text-slate-900 leading-tight">
+                A carretinha ideal para <br><span class="gradient-text">o seu trabalho ou lazer.</span>
+            </h1>
+            <p class="text-slate-600 max-w-xl mx-auto mb-8 text-lg">Fabricação própria de reboques homologados pelo DENATRAN, com máxima resistência e segurança.</p>
+        </div>
+        <div class="absolute top-0 left-1/2 -translate-x-1/2 w-full h-full bg-blue-50/50 -z-10 blur-3xl"></div>
+    </section>
+
+    <section class="max-w-7xl mx-auto px-4 mb-12">
+        <div id="filter-container" class="flex flex-wrap justify-center gap-3">
+            <button onclick="filterCars('todos')" class="filter-btn active px-6 py-2 rounded-full bg-blue-600 text-white font-semibold text-sm transition">Todos os Modelos</button>
+            <button onclick="filterCars('Fazendinha')" class="filter-btn px-6 py-2 rounded-full bg-white border border-slate-200 text-slate-600 font-semibold text-sm hover:bg-slate-50 transition">Fazendinha</button>
+            <button onclick="filterCars('Carga Baú')" class="filter-btn px-6 py-2 rounded-full bg-white border border-slate-200 text-slate-600 font-semibold text-sm hover:bg-slate-50 transition">Carga Baú</button>
+            <button onclick="filterCars('Moto/Jet')" class="filter-btn px-6 py-2 rounded-full bg-white border border-slate-200 text-slate-600 font-semibold text-sm hover:bg-slate-50 transition">Moto/Jet-Ski</button>
+            <button onclick="filterCars('Plataforma')" class="filter-btn px-6 py-2 rounded-full bg-white border border-slate-200 text-slate-600 font-semibold text-sm hover:bg-slate-50 transition">Plataformas</button>
+        </div>
+    </section>
+
+    <section id="estoque" class="max-w-7xl mx-auto px-4 pb-24">
+        <div id="car-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            </div>
+    </section>
+
+    <footer class="bg-slate-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <p class="text-slate-400">© 2026 ReboqueMaster Indústria e Comércio. Modelos 100% Homologados.</p>
+        </div>
+    </footer>
+
+    <script src="inventory.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
